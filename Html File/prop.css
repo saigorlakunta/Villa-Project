@@ -1,0 +1,36 @@
+*{
+            margin: 0;
+            padding: 0;
+        }
+        .head-img{
+            display: grid;
+            grid-template-columns: 20% 20%;
+            font-size: 15px;
+            margin-left: 40px;
+            margin-top: 7px;
+        }
+        .head-img a{
+            text-decoration: none;
+        }
+        .head-img img{
+            height: 15px;
+            width: 18px;
+            margin-right: 4px;
+        }
+        .details{
+            margin-left: 26px;
+            display: grid;
+            grid-template-columns: 34% 8% 10% 12% 9% 12%;
+            font-size: 19px;
+            justify-content: space-around;
+            margin-top: 15px;
+        }
+        .details a{
+            margin-top: 10px;
+            text-decoration: none;
+        }
+        .scroll img{
+            margin-top:  20px;
+            width: 100%;
+            position: relative;
+        }

@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villa Project</title>
+        <link rel=stylesheet href=cards.css>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .head-img{
+            display: grid;
+            grid-template-columns: 20% 20%;
+            font-size: 15px;
+            margin-left: 40px;
+            margin-top: 7px;
+        }
+        .head-img a{
+            text-decoration: none;
+        }
+        .head-img img{
+            height: 15px;
+            width: 18px;
+            margin-right: 4px;
+        }
+        .details{
+            margin-left: 26px;
+            display: grid;
+            grid-template-columns: 34% 8% 10% 12% 9% 12%;
+            font-size: 19px;
+            justify-content: space-around;
+            margin-top: 15px;
+        }
+        .details a{
+            margin-top: 10px;
+            text-decoration: none;
+        }
+        .scroll img{
+            margin-top:  20px;
+            width: 100%;
+            position: relative;
+        }
+        .button{
+            position: absolute;
+            top: 310px;
+            left: 363px;
+            background-color: white;
+            padding: 6px 12px;
+            font-size: 16px;
+            border-radius: 3px;
+        }
+        .can{
+            color: red;
+        }
+        .info{
+            position: absolute;
+            top: 350px;
+            left: 350px;
+            color: white;
+            font-size: 35px;
+        }
+        .logo{
+            position: absolute;
+            top: 1205px;
+            left: 95px;
+            background-color: orangered;
+        }
+        .high-img{
+            height: 400px;
+            position: absolute;
+            top: 840px;
+        }
+        .features{
+            margin: 120px;
+        }
+        .apart h4{
+            position: absolute;
+            top: 845px;
+            left: 450px;
+        }
+        .seaview{
+            position: absolute;
+            top: 855px;
+            left: 450px;
+            font-size: 35px;
+            margin-top: 20px;
+        }
+        .faq{
+            display: grid;
+            grid-template-columns: 1fr;
+            row-gap: 10px;
+            position: absolute;
+            top: 1000px;
+            /* padding-top: 100px; */
+            margin-left: 450px;
+            height: 150px;
+            width: 330px;
+        }
+        details{
+            margin: 10px 0;
+            border-bottom: 1px solid #ddd;
+            padding: 10px;
+        }
+        summary{
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        details p{
+            margin-top: 10px;
+            color: gray;
+        }
+        .sides{
+            height: 390px;
+            width: 260px;
+            box-shadow: 5px 5px 14px grey;
+            position: absolute;
+            top: 840px;
+            left: 850px;
+            border-radius: 5px;
+        }
+        .same{
+           display: grid;
+           grid-template-columns: 30% 60%;
+           margin: 30px;
+           margin-top: 18px;
+        }
+        .same h3,h5{
+            margin-left: 25px;
+        }
+        .video-bg{
+            width: 100%;
+            height: 380px;
+            margin-top: 450px;
+        }
+        .video{
+            position: absolute;
+            top: 1580px;
+            left: 300px;
+            width: 650px;
+            height: 280px;
+            border-radius: 7px;
+        }
+    .play-button{
+    position: absolute;
+    top: 1700px;
+    left: 615px;
+    transform: translate(-50%, -50%);
+    
+    width: 50px;
+    height: 50px;
+    background: red;
+    border-radius: 50%;
+    box-shadow: 3px 3px 5px ;
+    }
+
+    /* Triangle inside circle */
+   .play-button::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-40%, -50%);
+    
+    border-left: 20px solid white;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    }
+    .view h1,h4{
+        position: absolute;
+        top: 1420px;
+        left: 485px;
+    }
+    .view h1{
+        margin-top: 30px;
+        font-size: 28px;
+    }
+    .view h4{
+        margin-left: 55px;
+        font-size: 12px;
+        color: rgb(228, 36, 100);
+    }
+    .experience{
+        font-size: 9px;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        position: relative;
+        top: 160px;
+        /* column-gap: 30px; */
+        margin-left: 215px;
+    }
+    .one{
+        height: 65px;
+        width: 175px;
+        align-content: center;
+        background-color: #ffe9e6;
+        display: flex;
+        gap: 5px;
+        border-radius: 5px;
+    }
+    .one h1,h2{
+        margin-top: 12px;
+        margin-left: 10px;
+    }
+    .ball1{
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        background-color: orangered;
+        position: absolute;
+        /* top: 5px; */
+        left: 155px;
+    }
+     .ball2{
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        background-color: orangered;
+        position: absolute;
+        /* top: 120px; */
+        left: 530px; 
+    }
+     .ball3{
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        background-color: orangered;
+        position: absolute;
+        /* top: 90px; */
+        left: 900px; 
+    } 
+    .deal{
+        width: 100%;
+        height: 530px;
+        background-color: rgb(246, 248, 243);
+        position: relative;
+        top: 200px;
+    }
+    .best-deal{
+        margin-left: 110px;
+        padding-top: 60px;
+    }
+    .best-deal h3{
+         color: rgb(235, 27, 96);
+         margin-bottom: 5px;
+    }
+    .house-type{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        column-gap: 30px;
+        position: absolute;
+        top: 120px;
+        left: 800px;
+    }
+    .house-type button{
+        color: white;
+        padding: 10px 18px;
+        background-color: black;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+     .alignment{
+    height: 250px;
+    width: 260px;
+    font-size: 13px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* ✅ FIXED */
+    box-shadow: 5px 5px 8px grey;
+    padding: 25px;
+    border-radius: 5px;
+    margin-left: 110px;
+    margin-top: 42px;
+    row-gap: 15px;
+}
+.alignment h3{
+    color: gray;
+    font-weight: normal;
+}
+.alignment h1{
+    text-align: right; /* ✅ aligns values to right */
+    font-size: 16px;
+}
+    .deal-img{
+        position: absolute;
+        height: 290px;
+        top: 196px;
+        left: 460px;
+        width: 400px;
+    }
+    .extra-info{
+        width: 270px;
+        position: absolute;
+        top: 190px;
+        left: 940px;
+        font-size: 15px;
+    }
+    .extra-info h2{
+        font-size: 27px;
+        margin-bottom: 20px;
+        margin: 0;
+    }
+    .extra-info p{
+        margin-top: 20px;
+        color: gray;
+    }
+    .schedule{
+        color: white;
+        padding: 10px 18px;
+        background-color: black;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        position: absolute;
+        top: 440px;
+        left: 940px;
+    }
+    .property{
+        position: absolute;
+        top: 2600px;
+        left: 520px;
+    }
+    .property h3{
+        color: rgb(230, 20, 90);
+        text-align: center;
+    }
+    footer{
+        background-color: black;
+        width: 100%;
+        height: 100px;
+        text-align: center;
+        margin-top: 500px;
+        color: white;
+        align-content: center;
+    }
+    .contact img{
+        margin-top: 550px;
+        width: 100%;
+        /* position: relative; */
+    }
+    .contact h1,h3{
+        position: absolute;
+        top: 20px;
+    }
+    </style>
+</head>
+<body>
+    <header>
+    <div>
+        <div class="head-img">
+            <a href="#"><img src="../images folder/email-icon.png">saitejagorlakunta@gmail.com</a>
+            <a href="#"><img src="../images folder/email-icon.png">Sunny Isles Beach, FL 33160</a>
+        </div>
+        <div class="details">
+            <h1>VILLA</h1>
+            <a href="#">Home</a>
+            <a href="#property" target="_blank">Properties</a>
+            <a href="#">Properties Details</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Schedule a visit</a>
+        </div>
+    </div>
+    </header>
+    <div class="scroll">
+        <div>
+            <img src="../images folder/banner-01.jpg">
+        <div class="button">
+           Toronto, <span class="can">Canada</span>
+        </div>
+            <div class="info">
+                 <h2>HURRY! <br> GET THE BEST <br> VILLA FOR YOU</h2>
+            </div>
+        </div>
+    </div>
+    <div class="features">
+        <img src="../images folder/featured.jpg" class="high-img">
+        <img src="../images folder/featured-icon.png" class="logo">
+    </div>
+    <div class="apart">
+        <h4 style="color: rgb(233, 17, 100);">| FEATURED</h4>
+        <h1 class="seaview">Best Apartment <br> & Sea View</h1>
+    </div>
+</div>
+<div class="faq">
+    <details>
+        <summary>Best useful links?</summary>
+        <p>Get te best villa website template in HTML CSS and Bootstrap for your business.<br>
+        XYZ provides you the best services in the world.</p>
+    </details>
+    <details>
+    <summary>How does this work?</summary>
+        <p>Our villa agency helps you find the best properties with amazing sea views and luxury apartments.</p>
+    </details>
+     <details>
+    <summary>Why is Villa Agency the best?</summary>
+        <p>We provide trusted property services, so professional support and the best real estate listings</p>
+    </details>
+</div>
+<div class="sides">
+    <div class="same">
+       <img src="../images folder/info-icon-01.png">
+       <div>
+          <h3>250 m2</h3>
+          <h5>Total Flat space</h5>
+       </div> 
+    </div> <hr>
+    <div class="same">
+       <img src="../images folder/info-icon-02.png">
+       <div>
+          <h3>250 m2</h3>
+          <h5>Total Flat space</h5>
+       </div>
+    </div> <hr>
+    <div class="same">
+       <img src="../images folder/info-icon-03.png">
+       <div>
+          <h3>250 m2</h3>
+          <h5>Total Flat space</h5>
+       </div>
+    </div> <hr>
+    <div class="same">
+       <img src="../images folder/info-icon-04.png">
+       <div>
+          <h3>250 m2</h3>
+          <h5>Total Flat space</h5>
+       </div>
+    </div>
+</div>
+<div class="view">
+    <img src="../images folder/video-bg.jpg" class="video-bg">
+    <img src="../images folder/video-frame.jpg" class="video">
+     <div class="play-button"></div>
+     <h4>| VIDEO VIEW</h4>
+     <h1>Get Closer View & <br> Different Feeling</h1>
+</div>
+<div class="experience">
+    <div class="one">
+        <h1 style="font-size: 25px; color: orangered;">34</h1>
+        <h2>Buildings <br> finished now</h2>
+        <div class="ball1"></div>
+    </div>
+    <div class="one">
+        <h1 style="font-size: 25px; color: orangered;">12</h1>
+        <h2>Years of <br> Experience</h2>
+        <div class="ball2"></div>
+    </div>
+    <div class="one">
+        <h1 style="font-size: 25px; color: orangered;">24</h1>
+        <h2>Awards <br> won 2023</h2>
+        <div class="ball3"></div>
+    </div>
+</div>
+<div class="deal">
+    <div class="best-deal">
+        <h3>| Best Deal</h3>
+        <h1>Find Your Best Deal <br> Right Now!</h1>
+        <nav class="house-type">
+            <button style="background-color: rgb(228, 19, 19);">Apartment</button>
+            <button>Villa House</button>
+            <button>Pent House</button>
+        </nav>
+    </div>
+    <div class="alignment">
+        <h3>Total Flat Space</h3>
+        <h1>182 m2</h1> 
+        <h3>Floor Number</h3>
+        <h1>26th</h1> 
+        <h3>Number of Rooms</h3>
+        <h1>4</h1> 
+        <h3>Picking Available</h3>
+        <h1>Yes</h1> 
+        <h3>Payment Process</h3>
+        <h1>Bank</h1>
+    </div>
+    <!-- <div class="alignment">
+      <p>Total Flat Space</p><span>182 m2</span>
+      <p>Floor Number</p><span>26th</span>
+      <p>Number of Rooms</p><span>4</span>
+      <p>Parking Available</p><span>Yes</span>
+      <p>Payment Process</p><span>Bank</span>
+    </div> -->
+    <img src="../images folder/property-05.jpg" class="deal-img">
+    <div class="extra-info">
+        <h2>Extra About Property</h2>
+        <p>A villa is a luxurious, detached residential property, independent living with private gardens, swimming pools, and 
+            high-end amenities. Often located in scenic, tranquil, or suburban areas. <br><br> These exclusive, single-family homes provide maximum privacy, 
+            customizable designs, and premium comfort, making them a preferred, upscale lifestyle. </p>
+    </div>
+    <button class="schedule">Schedule a visit</button>
+</div>
+<div class="property">
+    <h3>| Properties</h3>
+    <h1>We Provide The Best <br> Property You Like</h1>
+</div>
+<div class="align-items">
+<div class="items">
+    <img src="../images folder/property-01.jpg">
+    <div class="price">
+        <button>Luxury Villa</button>
+        <b><p style="color: red;">$2.264.000</p></b>
+    </div>
+    <h2 style="font-size: 19px;">18 New Street Miami, OR 97219</h2>
+        <div class="item-details">
+            <h3>Bedrooms:8</h3>
+            <h3>Bathrooms:8</h3>
+            <h3>Area:545m2</h3>
+            <h3>Floor:3</h3>
+            <h3>Packing:6 spots</h3>
+        </div>
+        <button class="visit-site">Schedule a visit</button>
+</div>
+<div class="items">
+    <img src="../images folder/property-02.jpg">
+    <div class="price">
+        <button>Luxury Villa</button>
+        <b><p style="color: red;">$1.180.000</p></b>
+    </div>
+    <h2 style="font-size: 19px;">54 Mid Street Florida, OR 27001</h2>
+        <div class="item-details">
+            <h3>Bedrooms:6</h3>
+            <h3>Bathrooms:5</h3>
+            <h3>Area:450m2</h3>
+            <h3>Floor:3</h3>
+            <h3>Packing:8 spots</h3>
+        </div>
+        <button class="visit-site">Schedule a visit</button>
+</div>
+<div class="items">
+    <img src="../images folder/property-03.jpg">
+    <div class="price">
+        <button>Luxury Villa</button>
+        <b><p style="color: red;">$1.460.000</p></b>
+    </div>m p  
+    <h2 style="font-size: 19px;">26 Old Street Miami, OR 38540</h2>
+        <div class="item-details">
+            <h3>Bedrooms:5</h3>
+            <h3>Bathrooms:4</h3>
+            <h3>Area:225m2</h3>
+            <h3>Floor:3</h3>
+            <h3>Packing:6 spots</h3>
+        </div>
+        <button class="visit-site">Schedule a visit</button>
+</div>
+<div class="items">
+    <img src="../images folder/property-04.jpg">
+    <div class="price">
+        <button>Luxury Villa</button>
+        <b><p style="color: red;">$584.500</p></b>
+    </div>
+    <h2 style="font-size: 19px;">12 New Street Miami, OR 12650</h2>
+        <div class="item-details">
+            <h3>Bedrooms:4</h3>
+            <h3>Bathrooms:3</h3>
+            <h3>Area:125m2</h3>
+            <h3>Floor:25th</h3>
+            <h3>Packing:2 cars</h3>
+        </div>
+        <button class="visit-site">Schedule a visit</button>
+</div>
+<div class="items">
+    <img src="../images folder/property-05.jpg">
+    <div class="price">
+        <button>Luxury Villa</button>
+        <b><p style="color: red;">$925.600</p></b>
+    </div>
+    <h2 style="font-size: 19px;">34 Beach Street Miami, OR 42680</h2>
+        <div class="item-details">
+            <h3>Bedrooms:4</h3>
+            <h3>Bathrooms:4</h3>
+            <h3>Area:180m2</h3>
+            <h3>Floor:38th</h3>
+            <h3>Packing:2 cars</h3>
+        </div>
+        <button class="visit-site">Schedule a visit</button>
+</div>
+<div class="items">
+    <img src="../images folder/property-06.jpg">
+    <div class="price">
+        <button>Luxury Villa</button>
+        <b><p style="color: red;">$450.000</p></b>
+    </div>
+    <h2 style="font-size: 19px;">22 New Street Portland, OR 16540</h2>
+        <div class="item-details">
+            <h3>Bedrooms:3</h3>
+            <h3>Bathrooms:2</h3>
+            <h3>Area:165m2</h3>
+            <h3>Floor:26th</h3>
+            <h3>Packing:3 cars</h3>
+        </div>
+        <button class="visit-site">Schedule a visit</button>
+</div>
+</div>
+<!-- <div class="properties" id="property">
+    <header>
+    <div>
+        <div class="head-img">
+            <a href="#"><img src="../images folder/email-icon.png">saitejagorlakunta@gmail.com</a>
+            <a href="#"><img src="../images folder/email-icon.png">Sunny Isles Beach, FL 33160</a>
+        </div>
+        <div class="details">
+            <h1>VILLA</h1>
+            <a href="#">Home</a>
+            <a href="#">Properties</a>
+            <a href="#">Properties Details</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Schedule a visit</a>
+        </div>
+    </div>
+    </header>
+    <img src="../images folder/page-heading-bg.jpg">
+    <button>Home/Properties</button>
+    <h1>Properties</h1>
+</div> -->
+<div class="contact">
+    <img src="../images folder/contact-bg.jpg">
+    <h3>| CONTACT US</h2>
+    <h1>Get In Touch <br> With Our Agents</h1>
+</div>
+<footer>
+    <h5>Copyright @ 2048 Villa Agency Co.,Ltd.All Rights Reserved.Design:saitejagorlakunta@gmail.com</h5>
+</footer>
+</body>
+</html>

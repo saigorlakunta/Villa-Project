@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="stylesheet.css">
+    <style>
+        .contact{
+         width:100%;
+         height:220px;
+         object-fit:cover;
+        }
+        .contact-text h3{
+         color: white;
+         font-size: 26px;
+         margin-top: 170px;
+         margin-left: 7px;
+        }
+         .heading-page{
+            position: absolute;
+            top: 25%;
+            left: 46%;
+            background-color: white;
+            padding: 5px 10px;
+            border-radius: 1px;
+            color: black;
+            font-size: 9px;
+        }
+        .contact-bg h3{
+          position: absolute;
+            top: -120px;
+            left: 44%;
+            font-size: 26px;
+            font-weight: bold;
+            color: white;
+        }
+          .contact-bg {
+            position: relative;
+         }
+
+        .contact-bg h1,
+         .contact-bg h2,
+        .contact-bg p {
+             position: absolute;
+             left: 240px;  
+            text-align: left;
+          }
+
+           .contact-bg h1 {
+            margin: 15px;
+             top: 90px;
+             left: 220px;
+             font-size: 35px;
+          }
+
+          .contact-bg h2 {
+               top: 60px;
+             font-size: 14px;
+             color: red;
+        }
+
+         .contact-bg p {
+            margin: 30px 0px;
+           top: 180px;
+           left: 237px;
+           width: 500px;
+           color: rgb(151, 149, 149);
+           font-size: 15px;
+         }
+         .map{
+          width:100%;
+          position: absolute;
+          top: 700px;
+         }
+
+         .map iframe{
+           border-radius:10px;
+           margin-top: 160px;
+         }
+         .email-card{
+            position: absolute;
+            top: 10px;
+            left: 25px;
+         }
+         .phone-card{
+            position: absolute;
+            top: -110px;
+            left: 25px;
+         }
+
+         .phone-card,
+         .email-card{
+           background:white;
+           padding:30px 50px;
+           border-radius:10px;
+           box-shadow:0 0 10px rgba(0,0,0,0.1);
+           display:flex;
+           align-items:center;
+           gap:10px;
+           margin: 0px 0px;
+          }
+         .phone-card img,
+         .email-card img{
+            width: 30px;
+          } 
+      .phone-card h4,.email-card h4{
+        font-size: 16px;
+   
+    }
+      .phone-card p,.email-card p{
+          font-size: 12px;
+      }
+      .contact-form{
+        width:399px;
+        background:white;
+        padding:36px 10px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.1);
+        display:flex;
+        flex-direction:column;
+        margin-top: 300px;
+        margin-left: 620px;
+       }
+       .contact-form button{
+            margin-top:40px;
+            width: 150px;
+            padding:10px;
+            background:black;
+            color:rgb(241, 240, 240);
+            border:none;
+            border-radius:20px;
+            margin-right: 230px;
+          }
+          .contact-form input,
+          .contact-form textarea{
+            margin:10px 0px;
+            padding:10px;
+            border-radius:20px;
+            border:0px solid #ddd;
+            background-color: #f1f1f1;
+         }
+          footer{
+            margin-top: 550px;
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:35px;
+         }
+
+    </style>
+
+</head>
+<body>
+     <header>
+          <div class="logo">
+           <a href="#"><img src="../images/email-icon.png">  info@company.com</a>
+           <a href="#"><img src="../images/email-icon.png">Sunny Isles Beach,FL 33160</a>
+          </div>
+          <div class="navbar">
+          <h1>VILLA</h1>
+          <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="properties details.html">Property Details</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="#" class="btn">Schedule a visit</a>
+          </div>
+          </div>
+    </header>
+    <div class="contact-bg">
+<img class="contact" src="../images/page-heading-bg.jpg">
+        <div class="heading-page">HOME / CONTACT US </div>
+        
+<div class="contact-bg">
+<h3> CONTACT US </h3>
+<br>
+<h2>| CONTACT US</h2>
+<br>
+<h1>Get In Touch <br>With Our Agents</h1>
+<br><br>
+<p>When you really need to download best websites, please our website XYZ. Also,
+tell your friends about our website. Thank you for visiting. There is a variety of Bootstrap
+HTML CSS templateson our website. if you need more information, please contact us.</p>
+</div>
+</div>
+<div class="contact-container">
+ <br><br>
+<!-- Google Map -->
+ <div class="map">
+<iframe
+src="https://www.google.com/maps?q=Hyderabad&output=embed"
+width="100%"
+height="400px"
+style="border:0;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+<br>
+<div class="contact-cards">
+
+<div class="phone-card">
+   <img src="../images/phone-icon.png">
+<div>
+<h4>010-020-0340</h4>
+<p>Phone Number</p>
+</div>
+</div>
+
+<div class="email-card">
+   <img src="../images/email-icon.png">
+<div>
+<h4>info@villa.co</h4>
+<p>Business Email</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<!-- Contact Form -->
+<div class="contact-form">
+
+<label>Full Name</label>
+<input type="text" placeholder="Your Name...">
+
+<label>Email Address</label>
+<input type="email" placeholder="Your E-mail...">
+
+<label>Subject</label>
+<input type="text" placeholder="Subject...">
+
+<label>Message</label>
+<textarea placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+</div>
+</div>
+<footer>
+   <p>Copyright © 2048 villa Agency Co., Ltd.All rights reserved.Design:Sai Teja</p>
+</footer>
+</body>
+</html>
